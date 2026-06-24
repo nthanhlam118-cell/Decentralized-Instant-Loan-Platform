@@ -1,0 +1,130 @@
+/* ===== HOME PAGE ===== */
+.home-body {
+  background: #f3f4f6;
+}
+
+/* Header */
+.home-header {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-logo {
+  height: 62px;
+}
+
+.home-header nav a {
+  margin-left: 28px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Hero */
+.home-hero {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: linear-gradient(160deg,#6a3cff,#b28cff);
+  border-radius: 28px;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  color: #fff;
+  box-shadow: 0 30px 70px rgba(0,0,0,.25);
+}
+
+/* Left */
+.hero-left h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 44px;
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+
+.hero-left h1 span {
+  color: #FFD36A;
+}
+
+.hero-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.hero-features li {
+  font-size: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-features i {
+  color: #2bff00;
+  margin-right: 12px;
+}
+
+/* Buttons */
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 16px 26px;
+  border-radius: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: .25s;
+}
+
+.btn.primary {
+  background: #FFD36A;
+  color: #3a2a00;
+}
+
+.btn.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255,211,106,.5);
+}
+
+.btn.outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn.outline:hover {
+  background: rgba(255,255,255,.15);
+}
+
+/* Right */
+.hero-right {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone-img {
+  width: 260px;
+  z-index: 2;
+}
+
+@keyframes dragonGlow {
+  0%,100% { opacity: .45; transform: scale(1); }
+  50% { opacity: .7; transform: scale(1.05); }
+}
+
+/* Footer */
+.home-footer {
+  text-align: center;
+  margin: 40px 0;
+  color: #777;
+  font-weight: 500;
+}

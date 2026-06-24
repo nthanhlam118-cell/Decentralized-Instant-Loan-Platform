@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>VAY88 – Quản lý khoản vay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lender.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>📋 LỊCH SỬ KHOẢN VAY</h1>
+
+  <div class="wallet">
+    <div><b>Ví:</b> <span id="account">Chưa kết nối</span></div>
+    <button onclick="connect()">Kết nối ví</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Khoản vay (ETH)</th>
+        <th>Người vay</th>
+        <th>Ngày tạo</th>
+        <th>Trạng thái</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody id="loanTable"></tbody>
+  </table>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.8.1/dist/ethers.umd.min.js"></script>
+<script src="lender.js"></script>
+</body>
+</html>

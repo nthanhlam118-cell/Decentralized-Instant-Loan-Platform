@@ -1,0 +1,16 @@
+{
+  "name": "loan-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network ganache"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.22.1"
+  },
+  "dependencies": {
+    "ethers": "^6.8.1"
+  }
+}

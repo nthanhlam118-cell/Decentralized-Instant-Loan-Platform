@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>VAY88 – Vay tiền nhanh</title>
+  <link rel="icon" href="logo_2.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="borrower.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <img src="logo_1-removebg-preview.png" class="logo"/>
+
+    <h1>Vay tiền nhanh VAY88</h1>
+
+    <div class="feature"><i class="fa-solid fa-circle-check"></i> An toàn – Minh bạch</div>
+    <div class="feature"><i class="fa-solid fa-circle-check"></i> Lãi suất rõ ràng</div>
+    <div class="feature"><i class="fa-solid fa-circle-check"></i> Giải ngân tức thì</div>
+    <img src="dragon.svg" class="dragon-home">
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <div class="wallet">
+      <div><b>Ví:</b> <span id="account">Chưa kết nối</span></div>
+      <button onclick="connect()">Kết nối ví</button>
+    </div>
+
+    <div class="section-title">Bạn muốn vay</div>
+
+    <div class="amount-line">
+      <span>Tối thiểu: 1 ETH</span>
+      <span>Tối đa: 20 ETH</span>
+    </div>
+
+    <input id="amount" type="range" min="1" max="20" value="5" oninput="calculateLoan()" />
+
+    <div class="term-box">
+      <div class="term active" data-months="6">6 tháng</div>
+      <div class="term" data-months="12">12 tháng</div>
+      <div class="term" data-months="24">24 tháng</div>
+      <div class="term" data-months="36">36 tháng</div>
+    </div>
+
+    <div class="summary">
+      <div class="row"><span>Gốc</span><span id="principalView"></span></div>
+      <div class="row"><span>Lãi</span><span id="interestView"></span></div>
+      <div class="row total"><span>Tổng phải trả</span><span id="totalView"></span></div>
+      <div class="monthly">Mỗi tháng trả: <span id="monthlyView"></span></div>
+    </div>
+
+    <button class="main-btn" onclick="createLoan()">Đăng ký vay</button>
+
+    <hr>
+
+    <div class="section-title">Danh sách khoản vay</div>
+    <select id="loanList" onchange="selectLoan()"></select>
+
+    <p>Trạng thái: <b><span id="loanStatus"></span></b></p>
+    <p>Gốc: <span id="loanPrincipal"></span></p>
+    <p>Tổng trả: <span id="loanTotal"></span></p>
+
+    <button id="withdrawBtn" class="action-btn withdraw" onclick="withdrawLoan()">Rút tiền</button>
+    <button id="repayBtn" class="action-btn repay" onclick="repayLoan()">Tất toán</button>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.8.1/dist/ethers.umd.min.js"></script>
+<script src="app.js"></script>
+
+<script>
+document.querySelectorAll('.term').forEach(t=>{
+  t.onclick=()=>{
+    document.querySelectorAll('.term').forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    calculateLoan();
+  }
+});
+</script>
+
+</body>
+</html>
